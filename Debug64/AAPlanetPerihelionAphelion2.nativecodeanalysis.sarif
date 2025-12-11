@@ -1,0 +1,131 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetperihelionaphelion2.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "e3d0983408239f293011e0df3e3ea45f6216c13ceb0e2231e7947f02cb7c9c07"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetperihelionaphelion2.h"
+          },
+          "hashes": {
+            "sha-256": "0fc1f1087a4c26fbab700190a98e45e220124cc71463e3a9d736dff3c0509aba"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamercury.h"
+          },
+          "hashes": {
+            "sha-256": "f942bbc72f8f2a66d6d06e62600e5928eecf8cba4a93e072d39dd1e82cddf6a4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavenus.h"
+          },
+          "hashes": {
+            "sha-256": "e21997c2b6c8ec43571d3ace650b6bcb5e105117de8d778111a2645946c17dd5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaearth.h"
+          },
+          "hashes": {
+            "sha-256": "aa3be3374aa8b332e970c3dec6893f77f3b64695a6f6629ccfff69a9db479430"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamars.h"
+          },
+          "hashes": {
+            "sha-256": "3cb5c88383dae07d26d87c7a99857efe8f7f1ca87a5b398581f6c320ddf22873"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aajupiter.h"
+          },
+          "hashes": {
+            "sha-256": "98429d6985c9684bde55ccebaf142801d3b2a71814a80c58ce84049dfed73e34"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturn.h"
+          },
+          "hashes": {
+            "sha-256": "02a30616909c96a724a7f26669ca26a592d1cd3bc27094149f2e17170ccb5f33"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aauranus.h"
+          },
+          "hashes": {
+            "sha-256": "87fffd786afcb6feb2857cf1aad2b2a34e220ece38b8b7b17033edb6acf5c45d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaneptune.h"
+          },
+          "hashes": {
+            "sha-256": "2b612c0b3fcdd268ed71e02484128576f60201b40d12e638655f3ada432ea157"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aapluto.h"
+          },
+          "hashes": {
+            "sha-256": "2b3a635c60c82b6164b3df9e8f97ef7146e556fd5cfb3992eab65120a2551e81"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aainterpolate.h"
+          },
+          "hashes": {
+            "sha-256": "b1c2db24027a754f55ec26d0f11785e6a619522178fbaf6a05933ae366443f9c"
+          }
+        }
+      ]
+    }
+  ]
+}

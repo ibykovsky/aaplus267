@@ -1,0 +1,99 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasun.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "99fd320b126b155cbd51bc1c6b5685b6a5eaf758cda3cc33a6b47d20f26fb00f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasun.h"
+          },
+          "hashes": {
+            "sha-256": "894e28faedd8802fba87fb5632b102b29d29a5ee4a4efa6e1c23c8f456842ee2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa3dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "f851179a2bfbf9fa79fdd5b5fd23845fb17a6d80a12777bef61ac18225a07e1d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aacoordinatetransformation.h"
+          },
+          "hashes": {
+            "sha-256": "d06b2937cabd9a68648c07fd5df36d7305cd3c86d3f181f53eb52a2e2b02db9f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa2dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "65210b875506bbbdd56767c9c82fcb5f0bbe72ccbae7b59a2039a3b0ca87e060"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaearth.h"
+          },
+          "hashes": {
+            "sha-256": "aa3be3374aa8b332e970c3dec6893f77f3b64695a6f6629ccfff69a9db479430"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aafk5.h"
+          },
+          "hashes": {
+            "sha-256": "2af5b2f6b324a55b3dee75503bdea049a5817794273565b8251d0ad7679be4e4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aanutation.h"
+          },
+          "hashes": {
+            "sha-256": "9a680d743adc35a0cbba2e732008e09863aa24ba5ccf50f4c03859efea756c02"
+          }
+        }
+      ]
+    }
+  ]
+}

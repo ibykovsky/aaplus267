@@ -1,0 +1,1027 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aatest.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "483c692a34f8229753692d879d4c09d246b03ab3eee2a354fd254d0fe15c5234"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa+.h"
+          },
+          "hashes": {
+            "sha-256": "b810f567b3e025f0aab98585bd273dc0bc6d1852ea381f4df9b8e1b1835c20db"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa2dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "65210b875506bbbdd56767c9c82fcb5f0bbe72ccbae7b59a2039a3b0ca87e060"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa3dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "f851179a2bfbf9fa79fdd5b5fd23845fb17a6d80a12777bef61ac18225a07e1d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaaberration.h"
+          },
+          "hashes": {
+            "sha-256": "0de8168fc8fc30f1e59c7907a869c777f196e0afe59d5cb0df6261584716e422"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaangularseparation.h"
+          },
+          "hashes": {
+            "sha-256": "aa3b3b21d0423472d404a192d2db768a5c8b13074bce72f551aed2ab0f076d24"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aabinarystar.h"
+          },
+          "hashes": {
+            "sha-256": "bd6f544dd8bfdfc7fa6be4f879f2640f66b830b3ed44608135e867f26330cdd6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aacoordinatetransformation.h"
+          },
+          "hashes": {
+            "sha-256": "d06b2937cabd9a68648c07fd5df36d7305cd3c86d3f181f53eb52a2e2b02db9f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aadate.h"
+          },
+          "hashes": {
+            "sha-256": "a33dcb73171ca8f01d7f769dd462362bd1bdd6e69b4211ce92940e88a27652c1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aadiameters.h"
+          },
+          "hashes": {
+            "sha-256": "12c212c15e6db6232136897f1afc3b47a5ef5de71fe17270fb5b555d2f9fc3fc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aadynamicaltime.h"
+          },
+          "hashes": {
+            "sha-256": "173ddde64b82bf4e537ec837294672e69ee112507f5b6e5ac38ee099d8b50481"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaearth.h"
+          },
+          "hashes": {
+            "sha-256": "aa3be3374aa8b332e970c3dec6893f77f3b64695a6f6629ccfff69a9db479430"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaeaster.h"
+          },
+          "hashes": {
+            "sha-256": "df0db7fcb1ab9156845cc764985a2ba676dfa6e7986a0d2ee70932e2101e37cf"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaeclipses.h"
+          },
+          "hashes": {
+            "sha-256": "8dc21e7219f3ddf4568668d1e9422661a72aafd7ef2eaecad5e398b56ddc19dc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaeclipticalelements.h"
+          },
+          "hashes": {
+            "sha-256": "3e047a0a4ddd28b7e27bf1b8fe6db3b3d12418411fad9abef33f854ebe9c6008"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaelementsplanetaryorbit.h"
+          },
+          "hashes": {
+            "sha-256": "2abbcbb33a072ba7aacd066e6b3debc39c997d4ffec0eb753662f521ef763a6e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaelliptical.h"
+          },
+          "hashes": {
+            "sha-256": "60546be00cb580a20c54b843f5822a9beb81e6c9a1e6a51e53fc1093f07fbde8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaelp2000.h"
+          },
+          "hashes": {
+            "sha-256": "09da5e28f30f9ae04743fc636dfece44e95f344d40370eb3e162bcf592b7849f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaequationoftime.h"
+          },
+          "hashes": {
+            "sha-256": "aae0a4a7994f940aeb29d7280ab0639cde7310f9bc636bbe4173f0c600c68cd5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaequinoxesandsolstices.h"
+          },
+          "hashes": {
+            "sha-256": "c014213aeb9bf8bbe3e494193bc7540ca21189e69416d9f7784ea889602d108e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaequinoxesandsolstices2.h"
+          },
+          "hashes": {
+            "sha-256": "058dcec4c540f94fe81b382ff9021535fddbd8a74a3819c0a0a875f9e15a48c9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aafk5.h"
+          },
+          "hashes": {
+            "sha-256": "2af5b2f6b324a55b3dee75503bdea049a5817794273565b8251d0ad7679be4e4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aagalileanmoons.h"
+          },
+          "hashes": {
+            "sha-256": "fb2e37441893cebde95638b175acabe795a4fed0ccbcd17009846b4ff0ff56dd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaglobe.h"
+          },
+          "hashes": {
+            "sha-256": "c281d945e03298c52b6d3b60bb4f000a2dcbbcb0b09f0d92ec55f2e5e4fd7048"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aahyperbolic.h"
+          },
+          "hashes": {
+            "sha-256": "09fb2900d02d2f60382a27a770a984f9f000b6136b6abd3ed4272cb0cf512354"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aailluminatedfraction.h"
+          },
+          "hashes": {
+            "sha-256": "128ed47ae5e5adb6e8e3d3586d71ae371ad7fd20009ce5580123c66a772344b6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aainterpolate.h"
+          },
+          "hashes": {
+            "sha-256": "b1c2db24027a754f55ec26d0f11785e6a619522178fbaf6a05933ae366443f9c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aajewishcalendar.h"
+          },
+          "hashes": {
+            "sha-256": "a002795702bbe3c34bb00c2f6398630554252f85492fd3cf986043a9b5b90084"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aajupiter.h"
+          },
+          "hashes": {
+            "sha-256": "98429d6985c9684bde55ccebaf142801d3b2a71814a80c58ce84049dfed73e34"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aakepler.h"
+          },
+          "hashes": {
+            "sha-256": "19a1bf8a7bf01a954d3bcbdd64e2db83ed27888a19048bfa1b2ab0e488c4174a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamars.h"
+          },
+          "hashes": {
+            "sha-256": "3cb5c88383dae07d26d87c7a99857efe8f7f1ca87a5b398581f6c320ddf22873"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamercury.h"
+          },
+          "hashes": {
+            "sha-256": "f942bbc72f8f2a66d6d06e62600e5928eecf8cba4a93e072d39dd1e82cddf6a4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoon.h"
+          },
+          "hashes": {
+            "sha-256": "7b87bc662ed823bf0785e65b0d90963f9fc12af7069d034de9e6e749688bd7f6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonilluminatedfraction.h"
+          },
+          "hashes": {
+            "sha-256": "f63beb8fd807ed408591cce9d11f54f8adfedb2ace3c581e2ce3fad5513514e4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonmaxdeclinations.h"
+          },
+          "hashes": {
+            "sha-256": "07aae68da4fa474423bc48786e25acaf4d6cba424f48fe5481bba760f7efcd86"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonmaxdeclinations2.h"
+          },
+          "hashes": {
+            "sha-256": "057071afc9cebd78bc7c8c09d95f35ce4274a1a9c05466e1fe3e247faff927a4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonnodes.h"
+          },
+          "hashes": {
+            "sha-256": "7f05b18a7f4a3c37cf21b620818dc0df8d096d80ec3ee339b6e65dd5d20d7c54"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonnodes2.h"
+          },
+          "hashes": {
+            "sha-256": "fc52900c10880b52cb61482077738354e96ac776e70b2fce0ddb05e316949e8c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonperigeeapogee.h"
+          },
+          "hashes": {
+            "sha-256": "e7fcc456449989d8f28360cdc94ace2305565b0c3e78b433feefcd85b3cc9c8b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonperigeeapogee2.h"
+          },
+          "hashes": {
+            "sha-256": "04c421ec68c2950e6f1dbac9b6a9406199f963b3fb90bb90972b6f953358e712"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonphases.h"
+          },
+          "hashes": {
+            "sha-256": "397ba112bba87233a7c3cac70963cdf942519c303cf15f51164779f2c23f5905"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonphases2.h"
+          },
+          "hashes": {
+            "sha-256": "cacc0be39d01c5e46b9fbd00968dd6d2ad7bd6e8547310d37d651b05d6530393"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoslemcalendar.h"
+          },
+          "hashes": {
+            "sha-256": "43e3a812c4504eb24cc6bb620c27a02adde6bd0f17d876014e375b7a3d8c713a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aanearparabolic.h"
+          },
+          "hashes": {
+            "sha-256": "2ba842a66251362b19e5f6a32e941f333551cb7b1732b9d80b3414cbc2fed488"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaneptune.h"
+          },
+          "hashes": {
+            "sha-256": "2b612c0b3fcdd268ed71e02484128576f60201b40d12e638655f3ada432ea157"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aanodes.h"
+          },
+          "hashes": {
+            "sha-256": "5e314f59753cba86e2ffd5de43a912f8ff2a8bf5167573cf3867fceaab1eceda"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaparabolic.h"
+          },
+          "hashes": {
+            "sha-256": "218ad062ded838440121ee5e9faaa0f35906dfd295b92a1e511e5edd867dd2f9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aanutation.h"
+          },
+          "hashes": {
+            "sha-256": "9a680d743adc35a0cbba2e732008e09863aa24ba5ccf50f4c03859efea756c02"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaparallactic.h"
+          },
+          "hashes": {
+            "sha-256": "d71698275e7764d79645cd92c84c55cfc2fdfcf0b713e530a07a052002fea9c2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaparallax.h"
+          },
+          "hashes": {
+            "sha-256": "55390df6a39522814b2a25f4e92c827c24f624ae9d3a9eee84da973d1e6fdc31"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaphysicaljupiter.h"
+          },
+          "hashes": {
+            "sha-256": "000dce3a0083667bc865451713ed131a6d0e086de9f82baa125c6b4a49d7738a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaphysicalmars.h"
+          },
+          "hashes": {
+            "sha-256": "a4b3b7cbb2d645aa1c0f7b8758aaaa1200db3a0c7346ddc6f350e3fba5ed86f9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaphysicalmoon.h"
+          },
+          "hashes": {
+            "sha-256": "4899574f07f98b83c7b96179da4bf21f97111d56e1fc256e1e5fa5762072f0f3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaphysicalsun.h"
+          },
+          "hashes": {
+            "sha-256": "8a3c9815bc95d320f2328ed88c5c18467bbb2d0472fa7f47f1a0513cbe69c178"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetaryphenomena.h"
+          },
+          "hashes": {
+            "sha-256": "0a194e4f737a5c96ec1a0c2cb0edf5c514389e1b069b1eea8c19e016c54b5282"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetaryphenomena2.h"
+          },
+          "hashes": {
+            "sha-256": "5953dc876c466b9049329f62341a9d010e086cf96bd4b71dc327eaec92bb3648"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetperihelionaphelion.h"
+          },
+          "hashes": {
+            "sha-256": "909813dbac0f2232ad673d78c5dd9639659da3f11984f6461a56db994d115ddf"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaplanetperihelionaphelion2.h"
+          },
+          "hashes": {
+            "sha-256": "0fc1f1087a4c26fbab700190a98e45e220124cc71463e3a9d736dff3c0509aba"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aapluto.h"
+          },
+          "hashes": {
+            "sha-256": "2b3a635c60c82b6164b3df9e8f97ef7146e556fd5cfb3992eab65120a2551e81"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaprecession.h"
+          },
+          "hashes": {
+            "sha-256": "7f9d3e35f4ea48ba0671734c679b92287f6da1db9ec5c3aab8ea36d95a1e28d3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aarefraction.h"
+          },
+          "hashes": {
+            "sha-256": "59144e60b3a4fbee4ff262280a27c56dd67b06dae42d5296e21acc7940d9a9eb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aarisetransitset.h"
+          },
+          "hashes": {
+            "sha-256": "450c26f6ec21b2aa7d702edff35aae089a3278af83b55efb0500d9a0536806d0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aarisetransitset2.h"
+          },
+          "hashes": {
+            "sha-256": "ff88d7691579274561d770948fb3037dc3d8275d59a4621b0f944efaf65b8adb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturn.h"
+          },
+          "hashes": {
+            "sha-256": "02a30616909c96a724a7f26669ca26a592d1cd3bc27094149f2e17170ccb5f33"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturnmoons.h"
+          },
+          "hashes": {
+            "sha-256": "39a7551df9607e320568b68ad1230a7f5eb0f837820d7d7acde36ecf877ed983"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturnrings.h"
+          },
+          "hashes": {
+            "sha-256": "cba2d08ec044dda1c3f28d97941811a254b41c715bb34a22390d9734cb1e0683"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasidereal.h"
+          },
+          "hashes": {
+            "sha-256": "9d2444b55b98bfebe04cb95873add56a571e519df943d07b04f8bb64e7a52f1f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aastellarmagnitudes.h"
+          },
+          "hashes": {
+            "sha-256": "a48e80fd9a40ed1b388a39fb51caaf4dd4bd2fe2b77f1a860828896d3cc86099"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasun.h"
+          },
+          "hashes": {
+            "sha-256": "894e28faedd8802fba87fb5632b102b29d29a5ee4a4efa6e1c23c8f456842ee2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aauranus.h"
+          },
+          "hashes": {
+            "sha-256": "87fffd786afcb6feb2857cf1aad2b2a34e220ece38b8b7b17033edb6acf5c45d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavenus.h"
+          },
+          "hashes": {
+            "sha-256": "e21997c2b6c8ec43571d3ace650b6bcb5e105117de8d778111a2645946c17dd5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop2013.h"
+          },
+          "hashes": {
+            "sha-256": "5a8341263e187ad879d120746d0aeb12ae144b4a64ecfe063d6558fd0faaadb2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87.h"
+          },
+          "hashes": {
+            "sha-256": "5713721e8747d05a75134a30080c34d31f9da4e38b406ff64b661223cc40496d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_emb.h"
+          },
+          "hashes": {
+            "sha-256": "0835ce76ea8d292ce805d397fe39385a2021920676b448e7d6d45e288fec2811"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_jup.h"
+          },
+          "hashes": {
+            "sha-256": "014419fd34954ed9bf49d2b1bb31f71a06a935be5ff03c7ceaa437dbf9bff41c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_mar.h"
+          },
+          "hashes": {
+            "sha-256": "c190d90f2d28dc6fcbb812e5bcc6340093fd1fc2810cb4c6a1c946b5434b1afa"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_mer.h"
+          },
+          "hashes": {
+            "sha-256": "5db513312771b4214a2a56c6d0a471d6d8952994dad629fd3d929377c51d6a99"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_nep.h"
+          },
+          "hashes": {
+            "sha-256": "2611e281539713be3c03d1acd5a2592740a7942479ad70a666bf11a199a479ed"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_sat.h"
+          },
+          "hashes": {
+            "sha-256": "2a61794b9493d1c960b899c21b22c92b4f86ba4e0a1ff8b6120019ee7ecee462"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_ura.h"
+          },
+          "hashes": {
+            "sha-256": "9e24e61c89f36f578a2c3b97b3a2cdf6be3c942acd94938588641067c0a220df"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87_ven.h"
+          },
+          "hashes": {
+            "sha-256": "753883d55615fca2322802e0b4a7a34b3fddc58398976ab08aff8d85d4d03d95"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_ear.h"
+          },
+          "hashes": {
+            "sha-256": "41678e1ae362b8b98bf9d64a8eb1160a188d308138b527b98b01c50984fb1070"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_emb.h"
+          },
+          "hashes": {
+            "sha-256": "6d60bb92feced1b4c799b674025bb4b0a2ca2e63c785065df27aca8a2d3aed14"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_jup.h"
+          },
+          "hashes": {
+            "sha-256": "024e67a4339f985e8d6006d951880f8bed4cf6bab60fca2915c1e064a568245e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_mar.h"
+          },
+          "hashes": {
+            "sha-256": "f5ed2516af0a161b4db5cf4a7f464308db84c486bd673eab74cbc996fd46f3e6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_mer.h"
+          },
+          "hashes": {
+            "sha-256": "cad406baeef0bdee8f74b8281ce6b731cf803892ffaa3a27519367ff29e01e7f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_nep.h"
+          },
+          "hashes": {
+            "sha-256": "51ab6a3d2be5e9a8f438afbd79e2d086811282564bd180d33808218584fab8e6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_sat.h"
+          },
+          "hashes": {
+            "sha-256": "3d6c373454e7da8265989ec2c096a05bdbcbaa40206e4e9e0ad00f7edd618a91"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_ura.h"
+          },
+          "hashes": {
+            "sha-256": "ed2a143a6d8f51de1b98431a540cf3b934bf3a8987132e32f4fe49a32bf968d5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_ven.h"
+          },
+          "hashes": {
+            "sha-256": "0113a5ce8efb297ebde5ac654f461977b25f7e7763695927c4bdc63b0c95e9a7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_ear.h"
+          },
+          "hashes": {
+            "sha-256": "f1b6fa640d82dcacd5dc7959d21170b789ff010274d16d3a3876ad3f4f3eae3c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_jup.h"
+          },
+          "hashes": {
+            "sha-256": "18e7f9836f4649f86586ee434b932e6d383800c108b38710f7fed2e927cb7812"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_mar.h"
+          },
+          "hashes": {
+            "sha-256": "169d78937d6516eaacfcf7ed629244551dc8d5dfad1442ed38dd71ac7990efdc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_mer.h"
+          },
+          "hashes": {
+            "sha-256": "f277f2900f6deec5b424fe852ca9ba86adfbe8d52b49ddfaf12889281fcc20d7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_nep.h"
+          },
+          "hashes": {
+            "sha-256": "a17e2ed35b15f74a306598720b8e80c3848e8dd908a92b41397d3581e799f48f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_sat.h"
+          },
+          "hashes": {
+            "sha-256": "359cabc9691d9e6690e599dfaa5bc171d55f9ce53f65259fedb0922f562fb266"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_ura.h"
+          },
+          "hashes": {
+            "sha-256": "988b381466c0e80a9414b32b433c77c3e2393b7a68fe51945e8de794801265c3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87b_ven.h"
+          },
+          "hashes": {
+            "sha-256": "8474701fe01ddc9500f5e592f452d95c01f97fbb1b2f1e0baea5ecd02120f075"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_ear.h"
+          },
+          "hashes": {
+            "sha-256": "cb639204c00265e9ad4c3f974f45f3195c425a8b6bc5c6249deb68e77cdda020"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_jup.h"
+          },
+          "hashes": {
+            "sha-256": "60288999e9f1a94e8af8995003851a60008f283874326418607bad9b235d3d02"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_mar.h"
+          },
+          "hashes": {
+            "sha-256": "99a42100a5ead215136e4793a2d107cba3da8c0bece7485fb1353d1a1ea40494"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_mer.h"
+          },
+          "hashes": {
+            "sha-256": "87c419e386b072f02edecc3b5d33fa09ec898e1e27a4b7bf2fa93b38f705c6e2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_nep.h"
+          },
+          "hashes": {
+            "sha-256": "3ad9acb4c9bb35310f4dca73ec476e11b7fbf2d7f86ecf9fdec9f68475f44777"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_sat.h"
+          },
+          "hashes": {
+            "sha-256": "b51b143fe68aafabb973958737256dca4426e9ba0322ff685d743ba9ec08d324"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_ura.h"
+          },
+          "hashes": {
+            "sha-256": "603ab20ec289869f40ef561528131ba6ecb43150b5fe5f475f318ca8b0a1f43c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87c_ven.h"
+          },
+          "hashes": {
+            "sha-256": "10d2f940e4a166cb8196f248ba946a8bce356e39694969ace6919f8cd8691164"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_ear.h"
+          },
+          "hashes": {
+            "sha-256": "f2a4a00e32b01406312ec0fc0b2cda3f14c1942b579882e79e973c659f312bc3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_jup.h"
+          },
+          "hashes": {
+            "sha-256": "09c61712542c71d3fb1eaf44b3df8a0d54fb0c80ad8f694767f1f95c23305d1f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_mar.h"
+          },
+          "hashes": {
+            "sha-256": "3e65723ff3879311ea20508870f538d11fc824766aa35373fe7214cff81ec08b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_mer.h"
+          },
+          "hashes": {
+            "sha-256": "fbf56b2d3918724b71679ad164197b584181389aa902b8629208c2a81fa531df"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_nep.h"
+          },
+          "hashes": {
+            "sha-256": "a19dc89a6b9db05285a84a9dd95ebf1d120f4fcc4fb462530a7b1d509dab5023"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_sat.h"
+          },
+          "hashes": {
+            "sha-256": "7a205d191a9d5db0c0c14a745026f14818c4f377f263091ddb1c0ba3cd8d4f5c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_ura.h"
+          },
+          "hashes": {
+            "sha-256": "76b6bf0a259cdfade337c16e9a4523147be6fdda459c23a38a2df110c2533c33"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_ven.h"
+          },
+          "hashes": {
+            "sha-256": "e6c74ed74c3746ece9153f29cc92fe705cd289a801f7db5d8ef430c15de2d33b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_ear.h"
+          },
+          "hashes": {
+            "sha-256": "3892b9672ef979a70fc39bbf9c7e98cf9aa155d53ec18f11f3f84275d1f2e8af"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_jup.h"
+          },
+          "hashes": {
+            "sha-256": "0a86239fc9d212050c0eb117d4fa85956fbae2ec3742c3da80c857593f1d0204"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_mar.h"
+          },
+          "hashes": {
+            "sha-256": "53a2c94926b3619bd97e57e06ad716f35d0d7467acdc383cdaf8a451c2491d6a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_mer.h"
+          },
+          "hashes": {
+            "sha-256": "6241ecc721ee5dc0c9934aa25ddd4e63b781a9a07b6895fa8a44ce8c56227317"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_nep.h"
+          },
+          "hashes": {
+            "sha-256": "2ff09d6aa6d096ed6805cd3cf52846357155c84a8fec88e3198da53800ec1337"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_sat.h"
+          },
+          "hashes": {
+            "sha-256": "74586b0207a34c984e09682de11cd2c598b8fdd822db9d687dffa543316ed76d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_sun.h"
+          },
+          "hashes": {
+            "sha-256": "c35bc0b84d68704bdfa3a3c6231478a50629d56877c9bec0c89a53c9af694a56"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_ura.h"
+          },
+          "hashes": {
+            "sha-256": "8d0347e9f379921ea364fbf869df20d6e104f8cdb58cf5cc6bb9eeccb598031c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87e_ven.h"
+          },
+          "hashes": {
+            "sha-256": "630e9c984027a7868a87696a29ab246d50932343741915f8872c0666feb5c2c3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aadefines.h"
+          },
+          "hashes": {
+            "sha-256": "ae0acba10279ba9750d8bcc5fcea524b1fc0476d2136881f2d30d897d8960c42"
+          }
+        }
+      ]
+    }
+  ]
+}

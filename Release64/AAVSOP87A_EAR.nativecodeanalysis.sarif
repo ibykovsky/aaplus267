@@ -1,0 +1,59 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_ear.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "334bfbe5ff027c6358438b6c1e972e2dd0d3ba403ac958a89f3c7980937db216"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87.h"
+          },
+          "hashes": {
+            "sha-256": "5713721e8747d05a75134a30080c34d31f9da4e38b406ff64b661223cc40496d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87a_ear.h"
+          },
+          "hashes": {
+            "sha-256": "41678e1ae362b8b98bf9d64a8eb1160a188d308138b527b98b01c50984fb1070"
+          }
+        }
+      ]
+    }
+  ]
+}

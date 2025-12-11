@@ -1,0 +1,83 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonperigeeapogee2.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "8063088f26103b0e1865a2083b1b683d22c7d4bede266204f7a60b2705a15e67"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoonperigeeapogee2.h"
+          },
+          "hashes": {
+            "sha-256": "04c421ec68c2950e6f1dbac9b6a9406199f963b3fb90bb90972b6f953358e712"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aamoon.h"
+          },
+          "hashes": {
+            "sha-256": "7b87bc662ed823bf0785e65b0d90963f9fc12af7069d034de9e6e749688bd7f6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aaelp2000.h"
+          },
+          "hashes": {
+            "sha-256": "09da5e28f30f9ae04743fc636dfece44e95f344d40370eb3e162bcf592b7849f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa3dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "f851179a2bfbf9fa79fdd5b5fd23845fb17a6d80a12777bef61ac18225a07e1d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aainterpolate.h"
+          },
+          "hashes": {
+            "sha-256": "b1c2db24027a754f55ec26d0f11785e6a619522178fbaf6a05933ae366443f9c"
+          }
+        }
+      ]
+    }
+  ]
+}

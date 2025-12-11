@@ -1,0 +1,612 @@
+[
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AA+.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AA+.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAAberration.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAAberration.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAAngularSeparation.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAAngularSeparation.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AABinaryStar.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AABinaryStar.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AACoordinateTransformation.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AACoordinateTransformation.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AADate.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AADate.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AADiameters.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AADiameters.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AADynamicalTime.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AADynamicalTime.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEarth.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEarth.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEclipses.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEclipses.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEclipticalElements.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEclipticalElements.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAElementsPlanetaryOrbit.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAElementsPlanetaryOrbit.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAElliptical.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAElliptical.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAELP2000.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAELP2000.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAELPMPP02.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAELPMPP02.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquationOfTime.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquationOfTime.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquinoxesAndSolstices.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquinoxesAndSolstices.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquinoxesAndSolstices2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAEquinoxesAndSolstices2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAFK5.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAFK5.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAGalileanMoons.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAGalileanMoons.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAGlobe.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAGlobe.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAHyperbolic.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAHyperbolic.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAIlluminatedFraction.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAIlluminatedFraction.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAInterpolate.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAInterpolate.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAJewishCalendar.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAJewishCalendar.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAJupiter.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAJupiter.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAKepler.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAKepler.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMars.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMars.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMercury.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMercury.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoon.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoon.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonIlluminatedFraction.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonIlluminatedFraction.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonMaxDeclinations.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonMaxDeclinations.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonMaxDeclinations2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonMaxDeclinations2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonNodes.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonNodes.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonNodes2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonNodes2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPerigeeApogee.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPerigeeApogee.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPerigeeApogee2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPerigeeApogee2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPhases.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPhases.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPhases2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoonPhases2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoslemCalendar.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAMoslemCalendar.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AANearParabolic.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AANearParabolic.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AANeptune.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AANeptune.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AANodes.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AANodes.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AANutation.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AANutation.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParabolic.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParabolic.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParallactic.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParallactic.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParallax.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAParallax.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalJupiter.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalJupiter.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalMars.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalMars.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalMoon.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalMoon.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalSun.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPhysicalSun.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetaryPhenomena.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetaryPhenomena.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetaryPhenomena2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetaryPhenomena2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetPerihelionAphelion.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetPerihelionAphelion.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetPerihelionAphelion2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPlanetPerihelionAphelion2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPluto.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPluto.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPrecession.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAPrecession.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AARefraction.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AARefraction.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AARiseTransitSet.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AARiseTransitSet.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AARiseTransitSet2.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AARiseTransitSet2.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturn.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturn.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturnMoons.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturnMoons.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturnRings.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AASaturnRings.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AASidereal.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AASidereal.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAStellarMagnitudes.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAStellarMagnitudes.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AASun.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AASun.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AATest.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AATest.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAUranus.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAUranus.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVenus.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVenus.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP2013.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP2013.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_EAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_EAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_EMB.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_EMB.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87A_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_EAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_EAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87B_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_EAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_EAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87C_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_EAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_EAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87D_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_EAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_EAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_SUN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_SUN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87E_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_EMB.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_EMB.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_JUP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_JUP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_MAR.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_MAR.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_MER.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_MER.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_NEP.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_NEP.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_SAT.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_SAT.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_URA.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_URA.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_VEN.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\AAVSOP87_VEN.cpp"
+  },
+  {
+    "directory": "C:\\Users\\Igor\\source\\repos\\aaplus267",
+    "command": "\"C:\\Windows\\system32\\CL.exe\" \/c \/nologo \/W4 \/WX- \/diagnostics:column \/O2 \/Ob1 \/D CODE_ANALYSIS \/D WIN32 \/D NDEBUG \/D _CONSOLE \/D _MBCS \/EHsc \/MT \/GS \/guard:cf \/Gy \/fp:precise \/std:c++17 \/permissive- \/Fo\"Release64\\\\\" \/Gd \/TP --target=amd64-pc-windows-msvc;  \"C:\\Users\\Igor\\source\\repos\\aaplus267\\stdafx.cpp\"",
+    "file": "C:\\Users\\Igor\\source\\repos\\aaplus267\\stdafx.cpp"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturn.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "f036a8745701c9d3208a2a73e47f86008748b41a20b6f15a159e2b4ae48838df"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aasaturn.h"
+          },
+          "hashes": {
+            "sha-256": "02a30616909c96a724a7f26669ca26a592d1cd3bc27094149f2e17170ccb5f33"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aacoordinatetransformation.h"
+          },
+          "hashes": {
+            "sha-256": "d06b2937cabd9a68648c07fd5df36d7305cd3c86d3f181f53eb52a2e2b02db9f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa2dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "65210b875506bbbdd56767c9c82fcb5f0bbe72ccbae7b59a2039a3b0ca87e060"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aavsop87d_sat.h"
+          },
+          "hashes": {
+            "sha-256": "7a205d191a9d5db0c0c14a745026f14818c4f377f263091ddb1c0ba3cd8d4f5c"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "PREfast Code Analysis",
+          "version": "14.42.34435.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aapluto.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "56a31282a19e51aaea365d169c1a0ab991e7a6841afebc5b68539a19f1616096"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/stdafx.h"
+          },
+          "hashes": {
+            "sha-256": "c12e34eaa426013f79e57652b65a68babe1aadd3f58533e7d01b9f20718dd5c6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aapluto.h"
+          },
+          "hashes": {
+            "sha-256": "2b3a635c60c82b6164b3df9e8f97ef7146e556fd5cfb3992eab65120a2551e81"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aacoordinatetransformation.h"
+          },
+          "hashes": {
+            "sha-256": "d06b2937cabd9a68648c07fd5df36d7305cd3c86d3f181f53eb52a2e2b02db9f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///c:/users/igor/source/repos/aaplus267/aa2dcoordinate.h"
+          },
+          "hashes": {
+            "sha-256": "65210b875506bbbdd56767c9c82fcb5f0bbe72ccbae7b59a2039a3b0ca87e060"
+          }
+        }
+      ]
+    }
+  ]
+}

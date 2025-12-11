@@ -1,0 +1,3 @@
+C:\Users\Igor\source\repos\aaplus267\Release64\AATest.exe.lastcodeanalysissucceeded
+C:\Users\Igor\source\repos\aaplus267\Release64\NativeCodeAnalysis.read.1.tlog
+C:\Users\Igor\source\repos\aaplus267\Release64\AATest.exe
